@@ -1,0 +1,7 @@
+cmake-build-debug
+cmake-build-release
+build
+.idea
+.vscode
+ycsb-0.17.0
+ycsb-0.17.0.tar.gz
